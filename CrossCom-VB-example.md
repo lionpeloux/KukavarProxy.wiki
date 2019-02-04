@@ -1,4 +1,4 @@
-Due to the use of the asynchronous interface in the KRC interface for SetInfoOn / SetInfoOff and the implementation of the necessary callback routines in the cCrossComm class, there are inevitably some changes to be made to the clients.
+Due to the use of the asynchronous interface in the KRC interface for `SetInfoOn / SetInfoOff` and the implementation of the necessary callback routines in the cCrossComm class, there are inevitably some changes to be made to the clients.
 
 ### Integrate the cCrossComm class into your own VB projects :
 
