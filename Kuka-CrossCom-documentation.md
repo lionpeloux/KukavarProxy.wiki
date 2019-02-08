@@ -18,7 +18,7 @@ private void btReadData_Click(object sender, EventArgs e) {
     KUKARoboter.KRCModel.CrossKrc.KrcVariableCommands.BeginShowVar("$OV_PRO" , callBackKRCReadData, obTest);
 }
 static void KRCReadData(IAsyncResult KRCResult) {
-    MessageBox.Show(KUKARoboter.KRCModel.CrossKrc.KrcVariableCommands.EndSho wVar(KRCResult));
+    MessageBox.Show(KUKARoboter.KRCModel.CrossKrc.KrcVariableCommands.EndShowVar(KRCResult));
 }
 ```
 _Code Snippet 3 : Reading of variable `$OV_PRO`_
